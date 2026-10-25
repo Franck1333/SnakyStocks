@@ -5,12 +5,14 @@ async def main(page: ft.Page):
     page.vertical_alignment = ft.MainAxisAlignment.CENTER
     page.horizontal_alignment = ft.CrossAxisAlignment.CENTER
 
-    async def refresh_info(e: ft.Event[ft.Button] = None):
+    async def refresh_info(e: ft.Event[ft.Button] = None): # type: ignore
         level = await battery.get_battery_level()
         state = await battery.get_battery_state()
+        #save_mode = await battery.is_in_battery_save_mode()
         info.value = (
             f"Battery level: {level}% \n"
             f"Battery state: {state.name} \n"
+            #f"Battery saver: {'ON' if save_mode else 'OFF'}"
         )
 
     async def on_state_change(e: ft.BatteryStateChangeEvent):
