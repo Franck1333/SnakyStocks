@@ -6,7 +6,7 @@ import datetime
 #Obtention de la date et de l'heure actuelle
 def temps_actuel():   
     tt = time.time()
-    system_time = datetime.datetime.fromtimestamp(tt).strftime("%d/%m/%Y, %H:%M:%S")
+    system_time = datetime.datetime.fromtimestamp(tt).strftime("%d/%m/%Y %H:%M:%S")
     print(("Voici la date et l'heure:",system_time))
     return system_time
 #---------------------------------------------

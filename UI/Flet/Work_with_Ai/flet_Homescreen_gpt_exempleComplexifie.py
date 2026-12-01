@@ -62,14 +62,17 @@ def main(page: ft.Page):
 
                     content=ft.Column(
                         controls=[
-
+                            #https://flet.dev/docs/controls/button#buttons-with-icons
+                            #https://flet.dev/docs/controls/iconbutton
+                            
                             # Première rangée
                             ft.Row(
                                 controls=[
-                                    app_button("📷"),
-                                    app_button("🌤"),
-                                    app_button("🎵"),
-                                    app_button("⚙️"),
+                                    ft.Button(content="ALPHA", icon=ft.Icons.WAVES_ROUNDED),
+                                    ft.Button(content="BRAVO",icon=ft.Icons.PARK_ROUNDED,icon_color=ft.Colors.GREEN_400),
+                                    app_button("CHARLIE01"),
+                                    app_button("CHARLIE02"),
+                                    app_button("DELTA"),
                                 ],
 
                                 alignment=ft.MainAxisAlignment.SPACE_AROUND,
@@ -78,17 +81,17 @@ def main(page: ft.Page):
                             # Deuxième rangée
                             ft.Row(
                                 controls=[
-                                    app_button("📚"),
-                                    app_button("❤️"),
-                                    app_button("📈"),
-                                    app_button("🗺"),
+                                    app_button("ECHO"),
+                                    app_button("FOXTROT"),
+                                    app_button("GOLF"),
+                                    app_button("INDIA"),
                                 ],
 
                                 alignment=ft.MainAxisAlignment.SPACE_AROUND,
                             ),
                         ],
 
-                        spacing=9,
+                        spacing=19,
                     ),
 
                     left=15,
@@ -105,8 +108,8 @@ def main(page: ft.Page):
 
                 ft.Container(
 
-                    width=1280,
-                    height= 720,
+                    width=1024,
+                    height= 512,
 
                     content=ft.Row(
                         controls=[
