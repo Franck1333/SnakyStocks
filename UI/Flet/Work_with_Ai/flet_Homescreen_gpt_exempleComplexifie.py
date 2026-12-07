@@ -68,11 +68,10 @@ def main(page: ft.Page):
                             # Première rangée
                             ft.Row(
                                 controls=[
-                                    ft.Button(content="ALPHA", icon=ft.Icons.WAVES_ROUNDED),
-                                    ft.Button(content="BRAVO",icon=ft.Icons.PARK_ROUNDED,icon_color=ft.Colors.GREEN_400),
-                                    app_button("CHARLIE01"),
-                                    app_button("CHARLIE02"),
-                                    app_button("DELTA"),
+                                    ft.Button(content="ALPHA",icon=ft.Image(src="1.png",width=96,height=96,),),
+                                    ft.Button(content="BRAVO",icon=ft.Image(src="2.png",width=96,height=96,),),
+                                    ft.Button(content="CHARLIE",icon=ft.Image(src="016.png",width=96,height=96,),),
+                                    ft.Button(content="DELTA",icon=ft.Image(src="030.png",width=96,height=96,),),
                                 ],
 
                                 alignment=ft.MainAxisAlignment.SPACE_AROUND,
@@ -81,10 +80,10 @@ def main(page: ft.Page):
                             # Deuxième rangée
                             ft.Row(
                                 controls=[
-                                    app_button("ECHO"),
-                                    app_button("FOXTROT"),
-                                    app_button("GOLF"),
-                                    app_button("INDIA"),
+                                    ft.Button(content="ECHO",icon=ft.Image(src="087.png",width=96,height=96,),),
+                                    ft.Button(content="FOXTROT",icon=ft.Image(src="088.png",width=96,height=96,),),
+                                    ft.Button(content="GOLF",icon=ft.Image(src="090.png",width=96,height=96,),),
+                                    ft.Button(content="INDIA",icon=ft.Image(src="100.png",width=96,height=96,),),
                                 ],
 
                                 alignment=ft.MainAxisAlignment.SPACE_AROUND,
@@ -108,15 +107,16 @@ def main(page: ft.Page):
 
                 ft.Container(
 
-                    width=1024,
-                    height= 512,
+                    width= 1250,
+                    height= 300,
 
                     content=ft.Row(
                         controls=[
-                            app_button("🌐"),
-                            app_button("✉"),
-                            app_button("🎵"),
-                            app_button("⚙"),
+                            ft.Button(content="🌐",icon=ft.Image(src="209.png",width=96,height=96,),),
+                            ft.Button(content="✉",icon=ft.Image(src="234.png",width=96,height=96,),),
+                            ft.Button(content="🎵",icon=ft.Image(src="391.png",width=96,height=96,),),
+                            ft.Button(content="⚙",icon=ft.Image(src="397.png",width=96,height=96,),),
+                            ft.Button(content="⚙",icon=ft.Image(src="505.png",width=96,height=96,),),
                         ],
 
                         alignment=ft.MainAxisAlignment.SPACE_AROUND,
@@ -130,4 +130,4 @@ def main(page: ft.Page):
     )
 
 
-ft.run(main)
+ft.run(main,assets_dir="./icone")
