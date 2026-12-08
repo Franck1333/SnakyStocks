@@ -1,18 +1,6 @@
 import flet as ft
 
-
-def app_button(name):
-    return ft.Container(
-        width=64,
-        height=64,
-        content=ft.CupertinoButton(
-            content=name
-        ),
-    )
-
-
 def main(page: ft.Page):
-
     page.title = "Homescreen Complexifié"
     page.padding = 0
 
@@ -40,7 +28,7 @@ def main(page: ft.Page):
                         controls=[
                             ft.Text("09:41"),
                             ft.Text("WiFi"),
-                            ft.Text("🔋 100%"),
+                            ft.Text("🔋100%"),
                         ],
 
                         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
@@ -48,7 +36,7 @@ def main(page: ft.Page):
 
                     left=20,
                     right=20,
-                    top=15,
+                    top=10,
                 ),
 
 
@@ -61,10 +49,7 @@ def main(page: ft.Page):
                 ft.Container(
 
                     content=ft.Column(
-                        controls=[
-                            #https://flet.dev/docs/controls/button#buttons-with-icons
-                            #https://flet.dev/docs/controls/iconbutton
-                            
+                        controls=[                            
                             # Première rangée
                             ft.Row(
                                 controls=[
@@ -129,5 +114,5 @@ def main(page: ft.Page):
         )
     )
 
-
+#####
 ft.run(main,assets_dir="./icone")
