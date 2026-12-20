@@ -26,7 +26,7 @@ def main(page: ft.Page):
 
                    content=ft.Row(
                        controls=[
-                           ft.Image(src="0000.jpg",width=1920,height=1080,fit=ft.BoxFit.COVER,anti_alias=True,filter_quality=ft.FilterQuality.HIGH,),
+                           ft.Image(src="0000.jpg",width=1920,height=1080,fit=ft.BoxFit.FILL,anti_alias=True,filter_quality=ft.FilterQuality.HIGH,),
                        ],
                    ),
                 ),
@@ -37,7 +37,7 @@ def main(page: ft.Page):
                 # # Positionnée dans le Stack
                 # # mais organisée avec un Row
                 # # ==================================================
-
+                #
                 #     content=ft.Row(
                 #         controls=[
                 #                 ft.SafeArea(
@@ -49,7 +49,7 @@ def main(page: ft.Page):
                 #                         controls=None, #Désactive les contrôles de lecture
                 #                         filter_quality=ft.FilterQuality.HIGH, #Active la qualité de filtrage pour la vidéo
                 #                         playlist_mode=ftv.PlaylistMode.LOOP, #Active le mode de lecture en boucle pour la playlist
-
+                #
                 #                         playlist=[
                 #                             ftv.VideoMedia("bf.mp4"),],),)
                 #         ],
